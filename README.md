@@ -1,0 +1,1 @@
+# Predykcja-insulinoodpornosci-z-uzyciem-uczenia-maszynowego
